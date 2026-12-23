@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xycry</title>
+<meta name="description" content="Websites, Windows apps and game mods by xycry.">
+<meta name="theme-color" content="#2a1450">
+<meta property="og:title" content="xycry">
+<meta property="og:description" content="Websites, Windows apps and game mods by xycry.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://xycry.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M14 2L17.6 10.4L26 14L17.6 17.6L14 26L10.4 17.6L2 14L10.4 10.4Z' fill='%23a77bff'/%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0e0717;
+    --line: #33244a;
+    --text: #eee8f7;
+    --muted: #a99bc0;
+    --accent: #b592ff;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: linear-gradient(#2a1450, var(--bg) 46rem) no-repeat var(--bg);
+    color: var(--text);
+    font: 1.0625rem/1.6 system-ui, "Segoe UI", sans-serif;
+  }
+  header, main, footer {
+    width: min(100% - 2.5rem, 66rem);
+    margin-inline: auto;
+  }
+  a { color: var(--accent); text-underline-offset: .25em; text-decoration-thickness: 1px; }
+  a:hover { color: var(--text); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+
+  header { padding: clamp(4rem, 14vh, 9rem) 0 clamp(4rem, 12vh, 7rem); }
+  .wordmark { display: flex; align-items: flex-start; gap: .06em; font-size: clamp(5rem, 21vw, 14rem); }
+  h1 { font-size: inherit; font-weight: 800; line-height: 1.15; letter-spacing: -.035em; }
+  .wordmark svg { width: .36em; height: .36em; flex: none; margin-top: .16em; }
+  .lead { margin-top: 2.25rem; font-size: clamp(1.25rem, 2.6vw, 1.625rem); line-height: 1.4; max-width: 30ch; }
+  .links { display: flex; gap: 1.75rem; margin-top: 1.5rem; }
+
+  h2 { font-size: 1.0625rem; font-weight: 600; color: var(--muted); padding-bottom: 1rem; }
+  ul { list-style: none; padding: 0; }
+  li {
+    display: grid;
+    grid-template-columns: 17rem 1fr 8rem;
+    gap: .5rem 2rem;
+    align-items: baseline;
+    padding: 1.75rem 0;
+    border-top: 1px solid var(--line);
+  }
+  h3 { font-size: 1.625rem; font-weight: 700; line-height: 1.2; letter-spacing: -.025em; }
+  .about { max-width: 52ch; }
+  .tech { color: var(--muted); font-size: .9375rem; margin-top: .35rem; }
+  .where { text-align: right; color: var(--muted); }
+
+  footer { padding: 2rem 0 4rem; border-top: 1px solid var(--line); color: var(--muted); }
+
+  @media (max-width: 48rem) {
+    li { grid-template-columns: 1fr; }
+    .where { text-align: left; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wordmark">
+    <h1>xycry</h1>
+    <svg viewBox="0 0 28 28" aria-hidden="true">
+      <defs>
+        <linearGradient id="star" x1="2" y1="2" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#d6c2ff"/><stop offset=".55" stop-color="#a77bff"/><stop offset="1" stop-color="#6a35c9"/>
+        </linearGradient>
+      </defs>
+      <path d="M14 2L17.6 10.4L26 14L17.6 17.6L14 26L10.4 17.6L2 14L10.4 10.4Z" fill="url(#star)"/>
+      <circle cx="14" cy="14" r="2.4" fill="#0e0717"/>
+    </svg>
+  </div>
+  <p class="lead">I make websites, Windows apps and game mods.</p>
+  <nav class="links" aria-label="Profiles">
+    <a href="https://github.com/xycry">GitHub</a>
+    <a href="https://lyth.cc">lyth.cc</a>
+  </nav>
+</header>
+
+<main>
+  <h2>Projects</h2>
+  <ul>
+    <li>
+      <h3>lyth.cc</h3>
+      <div class="about">
+        <p>Profile pages you design yourself, with video backgrounds, soundtracks, collectible badges and live presence.</p>
+        <p class="tech">TypeScript, React, Supabase</p>
+      </div>
+      <p class="where"><a href="https://lyth.cc" aria-label="Visit lyth.cc">Visit site</a></p>
+    </li>
+    <li>
+      <h3>lythcord</h3>
+      <div class="about">
+        <p>A cozy, rose-themed Discord mod that hides the clutter and comes with four plugin presets. Built on Vencord.</p>
+        <p class="tech">TypeScript</p>
+      </div>
+      <p class="where">Private</p>
+    </li>
+    <li>
+      <h3>lyth-API</h3>
+      <div class="about">
+        <p>A native Windows launcher that turns command-line AI agents like Claude Code and OpenCode into a chat app.</p>
+        <p class="tech">C++, Dear ImGui, Direct3D 11</p>
+      </div>
+      <p class="where">Private</p>
+    </li>
+    <li>
+      <h3>Ethereal Client</h3>
+      <div class="about">
+        <p>A Minecraft 1.21.1 client with a redesigned interface and custom features. Built on Anubis, still in development.</p>
+        <p class="tech">Minecraft mod</p>
+      </div>
+      <p class="where"><a href="https://github.com/xycry/etherealclient" aria-label="Ethereal Client on GitHub">GitHub</a></p>
+    </li>
+    <li>
+      <h3>Repentogon-gov</h3>
+      <div class="about">
+        <p>My own Repentogon mod for The Binding of Isaac.</p>
+        <p class="tech">The Binding of Isaac mod</p>
+      </div>
+      <p class="where"><a href="https://github.com/xycry/Repentogon-gov" aria-label="Repentogon-gov on GitHub">GitHub</a></p>
+    </li>
+  </ul>
+</main>
+
+<footer>
+  <p>xycry, 2026</p>
+</footer>
+
+</body>
+</html>
